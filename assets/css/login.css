@@ -1,0 +1,106 @@
+/* Layout */
+
+.login-page{
+    display:flex;
+    min-height:85vh;
+}
+
+/* LEFT IMAGE SIDE */
+
+.login-left{
+    flex:1;
+    background:url("../images/hero.jpg") center/cover no-repeat;
+    position:relative;
+}
+
+.overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.45);
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+
+.overlay h1{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+/* RIGHT FORM SIDE */
+
+.login-right{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* LOGIN CARD */
+
+.login-card{
+    width:360px;
+}
+
+.login-card h2{
+    margin-bottom:5px;
+}
+
+.login-subtitle{
+    color:#666;
+    margin-bottom:25px;
+}
+
+/* FORM */
+
+.form-group{
+    margin-bottom:15px;
+}
+
+.form-group label{
+    display:block;
+    margin-bottom:5px;
+}
+
+.form-group input{
+    width:100%;
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:6px;
+}
+
+/* BUTTON */
+
+.login-btn{
+    width:100%;
+    padding:10px;
+    background:#1e3c72;
+    color:white;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.login-btn:hover{
+    background:#16325c;
+}
+
+/* REGISTER */
+
+.register-link{
+    margin-top:15px;
+}
+
+/* ERROR */
+
+.login-error{
+    background:#ffe6e6;
+    color:#b30000;
+    padding:8px;
+    border-radius:6px;
+    margin-bottom:15px;
+}

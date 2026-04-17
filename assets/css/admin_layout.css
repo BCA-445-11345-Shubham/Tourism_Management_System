@@ -1,0 +1,127 @@
+/* ===== ADMIN LAYOUT ===== */
+
+.admin-wrapper{
+    display:flex;
+    min-height:100vh;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+
+/* ===== SIDEBAR ===== */
+
+.sidebar{
+    width:240px;
+    background:#1e3c72;
+    color:white;
+    padding:25px 20px;
+}
+
+.sidebar h2{
+    margin-bottom:30px;
+    font-size:22px;
+}
+
+.sidebar a{
+    display:block;
+    color:white;
+    text-decoration:none;
+    padding:10px 12px;
+    margin-bottom:10px;
+    border-radius:6px;
+    transition:0.25s;
+}
+
+.sidebar a:hover{
+    background:rgba(255,255,255,0.15);
+}
+
+
+/* ===== MAIN CONTENT ===== */
+
+.main-content{
+    flex:1;
+    padding:35px;
+    background:#f4f6f9;
+}
+
+.main-content h1{
+    margin-bottom:25px;
+}
+
+
+/* ===== DASHBOARD GRID ===== */
+
+.dashboard-cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+
+/* ===== DASHBOARD CARD ===== */
+
+.admin-card{
+    /*background:white;*/
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 6px 18px rgba(0,0,0,0.08);
+    transition:0.25s;
+}
+
+.admin-card:hover{
+    transform:translateY(-4px);
+    box-shadow:0 12px 25px rgba(0,0,0,0.12);
+}
+
+.admin-card h3{
+    font-size:15px;
+    color:#666;
+    margin-bottom:10px;
+}
+
+.admin-card p{
+    font-size:32px;
+    font-weight:bold;
+}
+
+
+/* ===== CARD COLORS ===== */
+
+.admin-card.blue{
+    border-top:4px solid #1e3c72;
+}
+
+.admin-card.purple{
+    border-top:4px solid #6f42c1;
+}
+
+.admin-card.green{
+    border-top:4px solid #28a745;
+}
+
+.admin-card.teal{
+    border-top:4px solid #20c997;
+}
+
+.admin-card.red{
+    border-top:4px solid #dc3545;
+}
+
+.admin-card.orange{
+    border-top:4px solid #fd7e14;
+}
+
+
+/* ===== RESPONSIVE ===== */
+
+@media (max-width:768px){
+
+    .admin-wrapper{
+        flex-direction:column;
+    }
+
+    .sidebar{
+        width:100%;
+    }
+
+}

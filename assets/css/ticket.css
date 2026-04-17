@@ -1,0 +1,23 @@
+.ticket {
+    width: 600px;
+    margin: 50px auto;
+    background: white;
+    padding: 30px;
+    border: 2px dashed #1e3c72;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.ticket h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.ticket p {
+    margin-bottom: 10px;
+}
+
+@media print {
+    .btn {
+        display: none;
+    }
+}
